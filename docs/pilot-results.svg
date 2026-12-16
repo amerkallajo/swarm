@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="336" viewBox="0 0 1000 336" role="img" aria-labelledby="title description">
+  <title id="title">SWARM pilot test results with synthetic data</title>
+  <desc id="description">Four findings across three studios. Scores of 84, 81, and 81. Three local drafts and zero contact attempts.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#334541"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="336" rx="14" fill="#102320"/>
+  <rect x="660" y="0" width="340" height="336" rx="14" fill="url(#grid)"/>
+  <path d="M653 36v264M702 165h250" stroke="#38534d" stroke-width="1.5"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#b5cec6" font-size="17" font-weight="bold" letter-spacing="2">
+      <text x="44" y="56">SYNTHETIC PILOT</text>
+      <text x="604" y="56" text-anchor="end">SCORE / 100</text>
+    </g>
+    <g fill="#f3f9f4" font-size="23">
+      <text x="44" y="116">Studio 1</text>
+      <text x="44" y="176">Studio 2</text>
+      <text x="44" y="236">Studio 3</text>
+    </g>
+    <g stroke="#324d47" stroke-width="18" stroke-linecap="round">
+      <path d="M165 108h360M165 168h360M165 228h360"/>
+    </g>
+    <g stroke-width="18" stroke-linecap="round">
+      <path d="M165 108h302.4" stroke="#d7f48b"/>
+      <path d="M165 168h291.6M165 228h291.6" stroke="#83cfb7"/>
+    </g>
+    <g fill="#f3f9f4" font-size="25" text-anchor="end" font-weight="bold">
+      <text x="604" y="116">84</text>
+      <text x="604" y="176">81</text>
+      <text x="604" y="236">81</text>
+    </g>
+    <text x="44" y="294" fill="#b5cec6" font-size="20">4 findings from 3 reviewed websites</text>
+    <g font-size="67" font-weight="bold">
+      <text x="702" y="93" fill="#d7f48b">3</text>
+      <text x="702" y="239" fill="#f3f9f4">0</text>
+    </g>
+    <g fill="#f3f9f4" font-size="24">
+      <text x="702" y="128">Local drafts</text>
+      <text x="702" y="276">Contact attempts</text>
+    </g>
+  </g>
+</svg>
